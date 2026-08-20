@@ -1,37 +1,62 @@
-<!-- BANNER PRINCIPAL AUTOGERADO -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=Emelize%20Bonfim%20Mlot&fontSize=40&fontColor=ffffff&animation=twinkling&desc=Estudante%20de%20Engenharia%20de%20Software%20%7C%20Web%20Developer&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
+<div data-importer="image" align="center">
+  <img data-importer="image" height="150" src="https://i.pinimg.com/1200x/70/c3/62/70c36204f717ebc8cdec5707fed26418.jpg"  />
+</div>
 
-<br />
+###
 
-<!-- BOTÕES DE NAVEGAÇÃO -->
-<p align="center">
-  <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
+<div data-importer="socials" align="center">
+  <a href="www.linkedin.com/in/emelize-bonfim-mlot-2468883b4" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=8e3c3a&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
-  <a href="mailto:seu-email@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="ebonfimmlot@gmail.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=b8837b&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/RESUME-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-  </a>
-</p>
+</div>
 
-<br />
+###
 
-### 👋 Olá! Sou Emelize Bonfim Mlot
+<div data-importer="profile-views" align="center">
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=liz-whs.liz-whs&"  />
+</div>
 
-<!-- SEÇÃO DE BIO EM TABELA (HTML PURÍSSIMO PARA EVITAR QUEBRAS) -->
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <br />
-      <p><b>Estudante de Engenharia de Software & Desenvolvedora Web</b></p>
-      <p>Sou apaixonada por criar aplicações web modernas, funcionais e com design responsivo. Tenho foco em estruturar interfaces limpas e otimizar processos.</p>
-      <p>Atualmente, me dedico ao desenvolvimento de projetos como um <b>Dashboard Clínico Veterinário</b> e um <b>Guia de Bares em Curitiba</b>.</p>
-      <p>Meu playground técnico envolve <b>HTML5, CSS3, Python, Git</b> e ferramentas de modelagem de processos como BPMN.</p>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Space/Ringed%20Planet.png" width="180px" alt="Ilustração do Perfil" />
-    </td>
-  </tr>
-</table>
+###
+
+<h1 data-importer="text" align="center">Hi, there, i'm Emelize Bonfim Mlot</h1>
+
+###
+
+<h3 data-importer="text" align="left">🪹​ About Me</h3>
+
+###
+
+<p data-importer="text" align="left">​🦦​ Software Engineering student<br>​🍂​ Python • JS • HTML • CSS<br>​🍄​ IoT & ESP32<br>​🧇​ Learning by building<br>🧉​ Turning ideas into code</p>
+
+###
+
+<h3 data-importer="text" align="left">🪐 Language and tools</h3>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
+</div>
+
+###
+
+<h3 data-importer="text" align="left">🛷​  My Stats :</h3>
+
+###
+
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=liz-whs&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
+
+###
