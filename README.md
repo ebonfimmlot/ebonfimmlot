@@ -1,20 +1,17 @@
-<!-- BANNER PRINCIPAL (Largura total) -->
-<img src="URL_DA_SUA_IMAGEM_DE_BANNER" width="100%" alt="Header Banner" />
+<!-- BANNER PRINCIPAL AUTOGERADO -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=Emelize%20Bonfim%20Mlot&fontSize=40&fontColor=ffffff&animation=twinkling&desc=Estudante%20de%20Engenharia%20de%20Software%20%7C%20Web%20Developer&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
 
 <br />
 
-<!-- BOTÕES / LINKS DE NAVEGAÇÃO -->
+<!-- BOTÕES DE NAVEGAÇÃO -->
 <p align="center">
-  <a href="https://SEU_SITE.com">
-    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/SEU_LINKEDIN">
+  <a href="https://linkedin.com">
     <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:SEU_EMAIL@gmail.com">
+  <a href="mailto:seu-email@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="LINK_DO_SEU_CURRICULO_PDF">
+  <a href="#">
     <img src="https://img.shields.io/badge/RESUME-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
   </a>
 </p>
@@ -23,24 +20,18 @@
 
 ### 👋 Olá! Sou Emelize Bonfim Mlot
 
-<!-- SEÇÃO DE BIO EM 2 COLUNAS -->
+<!-- SEÇÃO DE BIO EM TABELA (HTML PURÍSSIMO PARA EVITAR QUEBRAS) -->
 <table>
   <tr>
-    <td width="65%" valign="top">
+    <td width="60%" valign="top">
       <br />
-      <p><b>Estudante de Engenharia de Software & Desenvolvedor Web</b></p>
-      
-      <p>Sou apaixonado por criar aplicações web modernas, funcionais e com design responsivo. Tenho foco em estruturar interfaces limpas e otimizar processos.</p>
-      
-      <p>Atualmente, estou me dedicando ao desenvolvimento de projetos como um <b>Dashboard Clínico Veterinário</b> e um <b>Guia de Bares em Curitiba</b>, além de aprimorar meu ecossistema de código.</p>
-      
+      <p><b>Estudante de Engenharia de Software & Desenvolvedora Web</b></p>
+      <p>Sou apaixonada por criar aplicações web modernas, funcionais e com design responsivo. Tenho foco em estruturar interfaces limpas e otimizar processos.</p>
+      <p>Atualmente, me dedico ao desenvolvimento de projetos como um <b>Dashboard Clínico Veterinário</b> e um <b>Guia de Bares em Curitiba</b>.</p>
       <p>Meu playground técnico envolve <b>HTML5, CSS3, Python, Git</b> e ferramentas de modelagem de processos como BPMN.</p>
     </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="URL_DA_SUA_ILUSTRACAO_OU_GIF" width="100%" alt="Ilustração do Perfil" />
+    <td width="40%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Space/Ringed%20Planet.png" width="180px" alt="Ilustração do Perfil" />
     </td>
   </tr>
 </table>
-
-<!-- DIVISOR INFERIOR (Opcional, estilo linha de arte) -->
-<img src="URL_DA_LINHA_DE_COR" width="100%" height="4px" />
