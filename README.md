@@ -51,12 +51,6 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/liz-whs/liz-whs/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
-
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31kwwsecns6efddtrsxfuqptkttu&count=3&width=1000&accent_color=b8837b&logo_color=8e3c3a)
 
 ###
