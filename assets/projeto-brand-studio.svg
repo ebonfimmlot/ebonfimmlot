@@ -1,8 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="107" viewBox="0 0 720 107">
-<defs><pattern id="listras" patternUnits="userSpaceOnUse" width="20" height="20"><rect width="20" height="20" fill="#741E31"/><rect width="10" height="20" fill="#F6BAD6"/></pattern></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="225" viewBox="0 0 720 225">
+<defs><pattern id="listras" patternUnits="userSpaceOnUse" width="20" height="20"><rect width="20" height="20" fill="#A36345"/><rect width="10" height="20" fill="#F6BAD6"/></pattern></defs>
 <path d="M9 29V13a8 8 0 0 1 8-8h165l22 19h500a8 8 0 0 1 8 8v64a8 8 0 0 1-8 8H17a8 8 0 0 1-8-8Z" fill="#2F020C"/>
 <path d="M4 25V10a8 8 0 0 1 8-8h165l22 19h500a8 8 0 0 1 8 8v63a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8Z" fill="#F1D3DF" stroke="#420D19" stroke-width="2"/>
 <path d="M5 25V10a7 7 0 0 1 7-7h164l24 22Z" fill="url(#listras)"/>
 <path d="M5 26h701" stroke="#420D19" opacity=".4"/><text x="27" y="62" fill="#420D19" font-family="Arial, sans-serif" font-weight="700" font-size="30">brand.studio</text><text x="28" y="85" fill="#420D19" font-family="Arial, sans-serif" font-weight="700" font-size="19">Identidade visual</text>
 <path d="M656 74l20-20m-16 0h16v16" fill="none" stroke="#420D19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 103h666v99a12 12 0 0 1-12 12H41a12 12 0 0 1-12-12Z" fill="#35231E"/>
+<path d="M24 99h666v99a12 12 0 0 1-12 12H36a12 12 0 0 1-12-12Z" fill="#FFF0E5" stroke="#A36345" stroke-width="2"/>
+<path d="M42 116v75" stroke="#A36345" stroke-width="3" stroke-linecap="round"/>
+<text x="57" y="132" fill="#35231E" font-family="Arial, sans-serif" font-size="20"><tspan x="57" dy="0">Laboratório para explorar nomes, logotipos, tipografia, símbolos</tspan><tspan x="57" dy="26">e paletas. Permite comparar propostas de identidade visual</tspan><tspan x="57" dy="26">e exportar os estudos.</tspan></text>
 </svg>
