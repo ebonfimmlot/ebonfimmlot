@@ -7,11 +7,11 @@
   <a href="mailto:ebonfimmlot@gmail.com"><img src="./assets/contato-email.svg" width="150" alt="Enviar e-mail para Emelize Bonfim Mlot"></a>
 </p>
 
-## Sobre mim
+## ![Sobre mim](./assets/titulo-sobre-mim.svg)
 
 ![Sou estudante de Engenharia de Software na PUCPR e estagiária na área de MarTech na Lima Consulting. Na faculdade e no estágio, venho aprendendo como a análise de requisitos, a prototipagem e os testes se conectam na prática. Gosto de ouvir quem usa uma ferramenta e entender como ela pode facilitar o dia a dia.](./assets/sobre-mim.svg)
 
-## Projetos selecionados
+## ![Projetos selecionados](./assets/titulo-projetos.svg)
 
 [![mkpause · Autorregulação emocional. Aplicação web desenvolvida em equipe para apoiar a autorregulação emocional de adolescentes, com registro de humor, atividades guiadas e histórico de uso.](./assets/projeto-mkpause.svg)](https://github.com/ebonfimmlot/MKpause)
 
@@ -19,7 +19,7 @@
 
 [![brand.studio · Identidade visual. Laboratório para explorar nomes, logotipos, tipografia, símbolos e paletas. Permite comparar propostas de identidade visual e exportar os estudos.](./assets/projeto-brand-studio.svg)](https://github.com/ebonfimmlot/brand.studio)
 
-## Tecnologias e práticas
+## ![Tecnologias e práticas](./assets/titulo-tecnologias.svg)
 
 ![Python, JavaScript, HTML e CSS](./assets/tecnologias-1.svg)
 
