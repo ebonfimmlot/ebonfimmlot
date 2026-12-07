@@ -1,7 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="335" height="53" viewBox="0 0 335 53">
-  <defs><pattern id="listras" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#741E31"/><rect width="7" height="14" fill="#F6BAD6"/></pattern></defs>
-  <path d="M6 50V15Q6 8 13 8H305L332 31V50Z" fill="#2F020C"/>
-  <path d="M2 46V10Q2 3 9 3H300L327 26V46Z" fill="#F6BAD6" stroke="#741E31" stroke-width="2"/>
-  <path d="M3 11Q3 4 10 4H300L308 11Z" fill="url(#listras)"/>
-  <text x="17" y="35" fill="#420D19" font-family="Trebuchet MS, Verdana, sans-serif" font-size="23" font-weight="700">Tecnologias e práticas</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="32" viewBox="0 0 280 32">
+  <rect x="1" y="7" width="4" height="19" rx="2" fill="#D995AE"/>
+  <text x="15" y="24" fill="#A8667E" font-family="Trebuchet MS, Verdana, sans-serif" font-weight="700" font-size="22">Tecnologias e práticas</text>
 </svg>
