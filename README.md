@@ -9,21 +9,17 @@
 
 ## Sobre mim
 
-Sou estudante de Engenharia de Software na PUCPR e estagiária na Lima Consulting, onde atuo na área de MarTech. Tenho interesse em análise de requisitos, modelagem de processos e qualidade de software. Busco compreender as necessidades dos usuários e os processos de negócio para orientar a especificação, a prototipagem e a validação de soluções.
+Ajudo a transformar processos confusos em soluções mais simples de usar. Meu trabalho começa pela conversa com quem vive o problema e ganha forma em fluxos, protótipos e testes.
+
+Hoje aplico essa abordagem em MarTech, no meu estágio na Lima Consulting, enquanto curso Engenharia de Software na PUCPR.
 
 ## Projetos selecionados
 
-[![brand.studio · Identidade visual](./assets/projeto-brand-studio.svg)](https://github.com/ebonfimmlot/brand.studio)
+[![mkpause · Autorregulação emocional. Aplicação web desenvolvida em equipe para apoiar a autorregulação emocional de adolescentes, com registro de humor, atividades guiadas e histórico de uso.](./assets/projeto-mkpause.svg)](https://github.com/ebonfimmlot/MKpause)
 
-Laboratório de identidade visual que desenvolvi para explorar nomes, logotipos, tipografia, símbolos e paletas. A ferramenta permite comparar propostas e exportar os estudos.
+[![Doggo · Internet das Coisas. Protótipo de Internet das Coisas desenvolvido em equipe com ESP32. A interface web local permite monitorar o peso da ração e a temperatura da água.](./assets/projeto-doggo.svg)](https://github.com/ebonfimmlot/Doggo)
 
-[![mkpause · Autorregulação emocional](./assets/projeto-mkpause.svg)](https://github.com/ebonfimmlot/MKpause)
-
-Aplicação web desenvolvida em equipe para apoiar a autorregulação emocional de adolescentes. O sistema permite registrar o estado emocional, realizar atividades guiadas e acompanhar o histórico de uso.
-
-[![Doggo · Internet das Coisas](./assets/projeto-doggo.svg)](https://github.com/ebonfimmlot/Doggo)
-
-Protótipo de Internet das Coisas desenvolvido em equipe com ESP32. A interface web local permite monitorar o peso da ração e a temperatura da água.
+[![brand.studio · Identidade visual. Laboratório para explorar nomes, logotipos, tipografia, símbolos e paletas. Permite comparar propostas de identidade visual e exportar os estudos.](./assets/projeto-brand-studio.svg)](https://github.com/ebonfimmlot/brand.studio)
 
 ## Tecnologias e práticas
 
