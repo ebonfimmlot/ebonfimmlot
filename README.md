@@ -9,9 +9,7 @@
 
 ## Sobre mim
 
-> **Sou estudante de Engenharia de Software na PUCPR e estagiária na área de MarTech na Lima Consulting.**
->
-> Na faculdade e no estágio, venho aprendendo como a análise de requisitos, a prototipagem e os testes se conectam na prática. Gosto de ouvir quem usa uma ferramenta e entender como ela pode facilitar o dia a dia.
+![Sou estudante de Engenharia de Software na PUCPR e estagiária na área de MarTech na Lima Consulting. Na faculdade e no estágio, venho aprendendo como a análise de requisitos, a prototipagem e os testes se conectam na prática. Gosto de ouvir quem usa uma ferramenta e entender como ela pode facilitar o dia a dia.](./assets/sobre-mim.svg)
 
 ## Projetos selecionados
 
@@ -31,4 +29,4 @@
 
 ## Spotify
 
-![Faixas ouvidas recentemente no Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31kwwsecns6efddtrsxfuqptkttu&count=3&width=720&accent_color=741E31&logo_color=741E31)
+![Faixas ouvidas recentemente no Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31kwwsecns6efddtrsxfuqptkttu&count=3&width=720&theme=light&bg_color=F8F4EA&text_color=420D19&artist_color=59444C&meta_color=695760&accent_color=741E31&logo_color=741E31&radius=14)
