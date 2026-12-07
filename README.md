@@ -1,58 +1,55 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="https://i.pinimg.com/1200x/70/c3/62/70c36204f717ebc8cdec5707fed26418.jpg"  />
-</div>
+<p align="center">
+  <img src="./assets/capa-perfil.svg" width="900" alt="Emelize Bonfim Mlot · Engenharia de Software · @ebonfimmlot">
+</p>
 
-###
+<p align="center">
+  <a href="https://www.linkedin.com/in/emelize-bonfim-mlot-2468883b4">LinkedIn</a> · <a href="mailto:ebonfimmlot@gmail.com">E-mail</a>
+</p>
 
-<div data-importer="socials" align="center">
-  <a href="www.linkedin.com/in/emelize-bonfim-mlot-2468883b4" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=8e3c3a&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="ebonfimmlot@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=b8837b&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-</div>
+## Sobre mim
 
-###
+Estudo Engenharia de Software na PUCPR, em Curitiba, e sou estagiária na Lima Consulting, onde atuo com MarTech. Gosto de conversar com quem vai usar a solução, entender como o processo funciona hoje e traduzir isso em requisitos, protótipos e testes.
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=liz-whs.liz-whs&"  />
-</div>
+## Projetos selecionados
 
-###
+<details open>
+<summary><img src="./assets/pasta.svg" width="24" alt=""> <strong>brand.studio</strong> · Identidade visual</summary>
 
-<h1 data-importer="text" align="center">Hi, there, i'm Emelize Bonfim Mlot</h1>
+Laboratório que criei para testar nomes, logotipos, tipografia, símbolos e paletas. Dá para comparar propostas e exportar os estudos.
 
-###
+[Ver repositório](https://github.com/ebonfimmlot/brand.studio)
 
-<h3 data-importer="text" align="left">🪹​ About Me</h3>
+</details>
 
-###
+<details>
+<summary><img src="./assets/pasta.svg" width="24" alt=""> <strong>MKpause</strong> · Autorregulação emocional</summary>
 
-<p data-importer="text" align="left">​🦦​ Software Engineering student<br>​🍂​ Python • JS • HTML • CSS<br>​🍄​ IoT & ESP32<br>​🧇​ Learning by building<br>🧉​ Turning ideas into code</p>
+Projeto em equipe para ajudar adolescentes a reconhecer como estão se sentindo, experimentar atividades de autorregulação e acompanhar seu histórico.
 
-###
+[Ver repositório](https://github.com/ebonfimmlot/MKpause)
 
-<h3 data-importer="text" align="left">🪐 Language and tools</h3>
+</details>
 
-###
+<details>
+<summary><img src="./assets/pasta.svg" width="24" alt=""> <strong>Doggo</strong> · IoT para pets</summary>
 
-<div data-importer="techs" align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
+Protótipo em equipe com ESP32 e uma interface web local para acompanhar o peso da ração e a temperatura da água.
 
-###
+[Ver repositório](https://github.com/ebonfimmlot/Doggo)
 
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31kwwsecns6efddtrsxfuqptkttu&count=3&width=1000&accent_color=b8837b&logo_color=8e3c3a)
+</details>
 
-###
+<details>
+<summary><img src="./assets/pasta.svg" width="24" alt=""> <strong>Acesso+</strong> · Acessibilidade digital</summary>
+
+Site sobre acessibilidade na web, desenvolvido com HTML, CSS e JavaScript.
+
+[Ver repositório](https://github.com/ebonfimmlot/acessibilidade)
+
+</details>
+
+## Ferramentas e práticas
+
+- **Análise e qualidade** · Levantamento de requisitos, UML, BPMN, documentação e testes
+- **Desenvolvimento e dados** · Python, JavaScript, HTML, CSS, PostgreSQL e MySQL
+- **Prototipagem e versionamento** · ESP32 e Git
