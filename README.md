@@ -9,7 +9,9 @@
 
 ## Sobre mim
 
-Sou estudante de Engenharia de Software na PUCPR e estagiária na área de MarTech na Lima Consulting. Na faculdade e no estágio, venho aprendendo como a análise de requisitos, a prototipagem e os testes se conectam na prática. Gosto de ouvir quem usa uma ferramenta e entender como ela pode facilitar o dia a dia.
+> **Sou estudante de Engenharia de Software na PUCPR e estagiária na área de MarTech na Lima Consulting.**
+>
+> Na faculdade e no estágio, venho aprendendo como a análise de requisitos, a prototipagem e os testes se conectam na prática. Gosto de ouvir quem usa uma ferramenta e entender como ela pode facilitar o dia a dia.
 
 ## Projetos selecionados
 
