@@ -4,12 +4,12 @@
   <path d="M3 44V21a8 8 0 0 1 8-8h74l21 19h133a8 8 0 0 1 8 8v100a8 8 0 0 1-8 8H11a8 8 0 0 1-8-8Z" fill="#741E31" stroke="#420D19" stroke-width="2"/>
   <path d="M4 35V21a7 7 0 0 1 7-7h74l23 21Z" fill="url(#listras)"/>
   <path d="M4 36h242" stroke="#F1D3DF" opacity=".45"/>
-  <g fill="#F1D3DF" font-family="Arial, sans-serif">
-    <text x="20" y="76" font-size="30" font-weight="700">Doggo</text>
+  <g fill="#F1D3DF" font-family="Trebuchet MS, Verdana, sans-serif">
+    <text x="20" y="76" font-family="Georgia, Times New Roman, serif" font-size="30" font-weight="700">Doggo</text>
     <text x="21" y="106" font-size="20">Internet das Coisas</text>
   </g>
   <path d="m214 101 15-15m-12 0h12v12" fill="none" stroke="#F1D3DF" stroke-width="2.5" stroke-linecap="round"/>
   <path d="M266 83 298 16h369a9 9 0 0 1 9 9v116a9 9 0 0 1-9 9H298Z" fill="#F6BAD6" stroke="#741E31" stroke-width="2"/>
   <circle cx="290" cy="83" r="5" fill="#741E31"/>
-  <text x="312" y="52" fill="#420D19" font-family="Arial, sans-serif" font-size="19"><tspan x="312" dy="0">Protótipo em equipe com ESP32.</tspan><tspan x="312" dy="24">A interface web local permite</tspan><tspan x="312" dy="24">monitorar o peso da ração e</tspan><tspan x="312" dy="24">a temperatura da água.</tspan></text>
+  <text x="312" y="52" fill="#420D19" font-family="Trebuchet MS, Verdana, sans-serif" font-size="19"><tspan x="312" dy="0">Protótipo em equipe com ESP32.</tspan><tspan x="312" dy="24">A interface web local permite</tspan><tspan x="312" dy="24">monitorar o peso da ração e</tspan><tspan x="312" dy="24">a temperatura da água.</tspan></text>
 </svg>
