@@ -3,53 +3,36 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emelize-bonfim-mlot-2468883b4">LinkedIn</a> · <a href="mailto:ebonfimmlot@gmail.com">E-mail</a>
+  <a href="https://www.linkedin.com/in/emelize-bonfim-mlot-2468883b4"><img src="./assets/contato-linkedin.svg" width="150" alt="LinkedIn de Emelize Bonfim Mlot"></a>
+  <a href="mailto:ebonfimmlot@gmail.com"><img src="./assets/contato-email.svg" width="150" alt="Enviar e-mail para Emelize Bonfim Mlot"></a>
 </p>
 
 ## Sobre mim
 
-Estudo Engenharia de Software na PUCPR, em Curitiba, e sou estagiária na Lima Consulting, onde atuo com MarTech. Gosto de conversar com quem vai usar a solução, entender como o processo funciona hoje e traduzir isso em requisitos, protótipos e testes.
+Sou estudante de Engenharia de Software na PUCPR e estagiária na Lima Consulting, onde atuo na área de MarTech. Tenho interesse em análise de requisitos, modelagem de processos e qualidade de software. Busco compreender as necessidades dos usuários e os processos de negócio para orientar a especificação, a prototipagem e a validação de soluções.
 
 ## Projetos selecionados
 
-<details open>
-<summary><img src="./assets/pasta.svg" width="24" alt=""> <strong>brand.studio</strong> · Identidade visual</summary>
+[![brand.studio · Identidade visual](./assets/projeto-brand-studio.svg)](https://github.com/ebonfimmlot/brand.studio)
 
-Laboratório que criei para testar nomes, logotipos, tipografia, símbolos e paletas. Dá para comparar propostas e exportar os estudos.
+Laboratório de identidade visual que desenvolvi para explorar nomes, logotipos, tipografia, símbolos e paletas. A ferramenta permite comparar propostas e exportar os estudos.
 
-[Ver repositório](https://github.com/ebonfimmlot/brand.studio)
+[![mkpause · Autorregulação emocional](./assets/projeto-mkpause.svg)](https://github.com/ebonfimmlot/MKpause)
 
-</details>
+Aplicação web desenvolvida em equipe para apoiar a autorregulação emocional de adolescentes. O sistema permite registrar o estado emocional, realizar atividades guiadas e acompanhar o histórico de uso.
 
-<details>
-<summary><img src="./assets/pasta.svg" width="24" alt=""> <strong>MKpause</strong> · Autorregulação emocional</summary>
+[![Doggo · Internet das Coisas](./assets/projeto-doggo.svg)](https://github.com/ebonfimmlot/Doggo)
 
-Projeto em equipe para ajudar adolescentes a reconhecer como estão se sentindo, experimentar atividades de autorregulação e acompanhar seu histórico.
+Protótipo de Internet das Coisas desenvolvido em equipe com ESP32. A interface web local permite monitorar o peso da ração e a temperatura da água.
 
-[Ver repositório](https://github.com/ebonfimmlot/MKpause)
+## Tecnologias e práticas
 
-</details>
+![Python, JavaScript, HTML e CSS](./assets/tecnologias-1.svg)
 
-<details>
-<summary><img src="./assets/pasta.svg" width="24" alt=""> <strong>Doggo</strong> · IoT para pets</summary>
+![PostgreSQL, MySQL, ESP32 e Git](./assets/tecnologias-2.svg)
 
-Protótipo em equipe com ESP32 e uma interface web local para acompanhar o peso da ração e a temperatura da água.
+**Práticas** · Análise de requisitos, UML, BPMN, documentação e testes.
 
-[Ver repositório](https://github.com/ebonfimmlot/Doggo)
+## Spotify
 
-</details>
-
-<details>
-<summary><img src="./assets/pasta.svg" width="24" alt=""> <strong>Acesso+</strong> · Acessibilidade digital</summary>
-
-Site sobre acessibilidade na web, desenvolvido com HTML, CSS e JavaScript.
-
-[Ver repositório](https://github.com/ebonfimmlot/acessibilidade)
-
-</details>
-
-## Ferramentas e práticas
-
-- **Análise e qualidade** · Levantamento de requisitos, UML, BPMN, documentação e testes
-- **Desenvolvimento e dados** · Python, JavaScript, HTML, CSS, PostgreSQL e MySQL
-- **Prototipagem e versionamento** · ESP32 e Git
+![Faixas ouvidas recentemente no Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31kwwsecns6efddtrsxfuqptkttu&count=3&width=720&accent_color=741E31&logo_color=741E31)
