@@ -1,3 +1,5 @@
+<p align="center"><a href="./README.en.md">English version</a></p>
+
 <p align="center">
   <img src="./assets/capa-perfil.svg" width="900" alt="Emelize Bonfim Mlot · Engenharia de Software · @ebonfimmlot">
 </p>
