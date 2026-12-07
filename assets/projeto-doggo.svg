@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="107" viewBox="0 0 720 107">
+<defs><pattern id="listras" patternUnits="userSpaceOnUse" width="20" height="20"><rect width="20" height="20" fill="#741E31"/><rect width="10" height="20" fill="#F6BAD6"/></pattern></defs>
+<path d="M9 29V13a8 8 0 0 1 8-8h165l22 19h500a8 8 0 0 1 8 8v64a8 8 0 0 1-8 8H17a8 8 0 0 1-8-8Z" fill="#2F020C"/>
+<path d="M4 25V10a8 8 0 0 1 8-8h165l22 19h500a8 8 0 0 1 8 8v63a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8Z" fill="#741E31" stroke="#420D19" stroke-width="2"/>
+<path d="M5 25V10a7 7 0 0 1 7-7h164l24 22Z" fill="url(#listras)"/>
+<path d="M5 26h701" stroke="#F1D3DF" opacity=".4"/><text x="27" y="62" fill="#F1D3DF" font-family="Arial, sans-serif" font-weight="700" font-size="30">Doggo</text><text x="28" y="85" fill="#F1D3DF" font-family="Arial, sans-serif" font-weight="700" font-size="19">Internet das Coisas</text>
+<path d="M656 74l20-20m-16 0h16v16" fill="none" stroke="#F1D3DF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
