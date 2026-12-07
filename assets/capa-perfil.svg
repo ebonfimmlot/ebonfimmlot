@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-label="Emelize Bonfim Mlot · Engenharia de Software">
+  <defs>
+    <pattern id="stripes" width="38" height="38" patternUnits="userSpaceOnUse">
+      <rect width="38" height="38" fill="#741E31"/>
+      <rect width="19" height="38" fill="#F6BAD6"/>
+    </pattern>
+    <clipPath id="frame"><rect width="900" height="310" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="310" fill="url(#stripes)"/>
+    <path d="M93 101V75a14 14 0 0 1 14-14h208a20 20 0 0 1 15 7l23 26h444a14 14 0 0 1 14 14v151a14 14 0 0 1-14 14H107a14 14 0 0 1-14-14Z" fill="#2F020C"/>
+    <path d="M79 94V68a14 14 0 0 1 14-14h208a20 20 0 0 1 15 7l23 26h444a14 14 0 0 1 14 14v151a14 14 0 0 1-14 14H93a14 14 0 0 1-14-14Z" fill="#F1D3DF" stroke="#420D19" stroke-width="3"/>
+    <path d="M79 106H797" stroke="#741E31" stroke-opacity=".45"/>
+    <text x="107" y="87" fill="#741E31" font-family="monospace" font-size="19">@ebonfimmlot</text>
+    <text x="107" y="161" fill="#420D19" font-family="Arial, sans-serif" font-weight="700" font-size="57" letter-spacing="-2">Emelize Bonfim</text>
+    <text x="107" y="219" fill="#420D19" font-family="Arial, sans-serif" font-weight="700" font-size="57" letter-spacing="-2">Mlot</text>
+    <text x="108" y="248" fill="#741E31" font-family="Arial, sans-serif" font-size="23">Engenharia de Software</text>
+    <path d="M727 112v-48a9 9 0 0 1 18 0v53a14 14 0 0 1-28 0V69" fill="none" stroke="#741E31" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
